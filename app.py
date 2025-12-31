@@ -3,8 +3,8 @@ import os, requests
 
 app = Flask(__name__)
 
-BOT_TOKEN = os.environ["8377505583:AAFxdtUOT62_IPSSftQfd1TDkDY09KIrM2E"]
-CHAT_ID = os.environ["-1003524387494"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
+CHAT_ID = os.environ["CHAT_ID"]  # your channel id, like -100...
 
 @app.get("/")
 def home():
